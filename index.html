@@ -4,11 +4,21 @@
   <meta charset="UTF-8">
   <!-- viewport-fit=cover: ocupa a tela toda em celulares com notch -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Avalie sua experiência</title>
+  <title>Avalie HG CLEAN HIGIENIZA - HIGIENIAÇÃO DE SOFA EM GUARULHOS</title>
+
+  <!-- Open Graph (prévia no WhatsApp, Telegram, redes sociais etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hg-clean-higieniza.github.io/HG-Clean/">
+  <meta property="og:title" content="Avalie HG CLEAN HIGIENIZA - HIGIENIAÇÃO DE SOFA EM GUARULHOS">
+  <meta property="og:description" content="Obrigado por nos avaliar. Conte como foi sua experiência?">
+  <meta property="og:image" content="https://hg-clean-higieniza.github.io/HG-Clean/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="321">
+  <meta property="og:image:height" content="320">
 
   <style>
     /* =========================================================
-       1. CORES E TAMANHOS  (aqui você ajusta o visual)
+1. CORES E TAMANHOS  (aqui você ajusta o visual)
        ========================================================= */
     :root {
       /* ┌──────────────────────────────────────────────────────┐
@@ -41,9 +51,9 @@
     }
 
     /* =========================================================
-       2. BASE
+2. BASE
        ========================================================= */
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
 
     /* Garante que o atributo hidden sempre esconda, mesmo em
        elementos que têm display definido por classe */
@@ -61,7 +71,7 @@
     }
 
     /* =========================================================
-       3. LAYOUT (coluna única, centralizada)
+3. LAYOUT (coluna única, centralizada)
        ========================================================= */
     .pagina {
       min-height: 100%;
@@ -88,7 +98,7 @@
     }
 
     /* =========================================================
-       4. LOGO
+4. LOGO
        ========================================================= */
     .logo {
       width: var(--largura-logo);
@@ -128,7 +138,7 @@
     }
 
     /* =========================================================
-       5. ESTRELAS EM ARCO
+5. ESTRELAS EM ARCO
        ========================================================= */
     .link-estrelas {
       display: block;
@@ -174,7 +184,7 @@
     }
 
     /* =========================================================
-       6. TEXTOS
+6. TEXTOS
        ========================================================= */
     .slogan {
       margin: 0;
@@ -206,7 +216,7 @@
     }
 
     /* =========================================================
-       7. BOTÃO
+7. BOTÃO
        ========================================================= */
     .botao-avaliar {
       display: flex;
@@ -278,161 +288,3 @@
       transform: translateY(1px);
       box-shadow: 0 2px 7px #0003, inset 0 1px 3px #0002;
     }
-
-    .botao-avaliar:focus-visible {
-      outline: 3px solid var(--cor-texto);
-      outline-offset: 3px;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .pagina > *, .estrela-arco, .botao-avaliar::after { animation: none !important; transition: none; }
-    }
-  </style>
-</head>
-
-<body>
-  <main class="pagina">
-
-    <!-- ===== 1. IDENTIDADE DA EMPRESA (logo; se falhar, mostra o nome) ===== -->
-    <img id="logo" class="logo" alt="" hidden>
-    <h1 id="nome-empresa" class="nome-empresa" hidden></h1>
-
-    <!-- ===== 2. SLOGAN (só aparece se preenchido no CONFIG) ===== -->
-    <p id="slogan" class="slogan" hidden></p>
-
-    <!-- ===== 3. ESTRELAS EM ARCO (decorativas; tocar nelas também leva ao Google) ===== -->
-    <a id="link-estrelas" class="link-estrelas" href="#" tabindex="-1" aria-hidden="true">
-      <svg class="estrelas-arco" viewBox="-120 -178 240 90" focusable="false">
-        <defs>
-          <linearGradient id="gradiente-estrela" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" style="stop-color: var(--cor-estrela-clara)"/>
-            <stop offset="1" style="stop-color: var(--cor-estrela)"/>
-          </linearGradient>
-          <path id="forma-estrela" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/>
-        </defs>
-
-        <!-- 5 estrelas sobre um arco de raio 150, a cada 20°, giradas para acompanhar a curva.
-             A do meio é maior (escala 1.92) e as das pontas menores (1.58): dá volume ao arco.
-             --atraso: 120ms entre uma estrela e outra (ordem esquerda → direita) -->
-        <g transform="translate(-96.4 -114.9) rotate(-40) scale(1.58)"><g class="estrela-arco" style="--atraso: 200ms"><use href="#forma-estrela" transform="translate(-12 -12)"/></g></g>
-        <g transform="translate(-51.3 -140.9) rotate(-20) scale(1.75)"><g class="estrela-arco" style="--atraso: 320ms"><use href="#forma-estrela" transform="translate(-12 -12)"/></g></g>
-        <g transform="translate(0 -150) scale(1.92)"><g class="estrela-arco" style="--atraso: 440ms"><use href="#forma-estrela" transform="translate(-12 -12)"/></g></g>
-        <g transform="translate(51.3 -140.9) rotate(20) scale(1.75)"><g class="estrela-arco" style="--atraso: 560ms"><use href="#forma-estrela" transform="translate(-12 -12)"/></g></g>
-        <g transform="translate(96.4 -114.9) rotate(40) scale(1.58)"><g class="estrela-arco" style="--atraso: 680ms"><use href="#forma-estrela" transform="translate(-12 -12)"/></g></g>
-      </svg>
-    </a>
-
-    <!-- ===== 4. MENSAGEM ===== -->
-    <p class="mensagem">
-      <span class="mensagem-titulo">Obrigado por nos avaliar.</span>
-      <span class="mensagem-texto">Conte como foi sua experiência?</span>
-    </p>
-
-    <!-- ===== 5. BOTÃO (o endereço é preenchido pelo JavaScript a partir do CONFIG) ===== -->
-    <a id="botao-avaliar" class="botao-avaliar" href="#"><span class="texto-botao">Clique para avaliar</span><span class="progresso-botao" aria-hidden="true"></span></a>
-  </main>
-
-  <script>
-    /* =========================================================
-       1. CONFIGURAÇÃO (único trecho a editar para cada cliente)
-       ========================================================= */
-    const CONFIG = {
-      // Nome exibido se o logo não existir ou falhar ao carregar
-      nome: "HG CLEAN HIGIENIZA - HIGIENIAÇÃO DE SOFA EM GUARULHOS",
-      // Caminho do arquivo do logo (mesma pasta deste index.html)
-      logo: "logo.png",
-      // true = logo recortado em círculo (estilo Instagram); use um logo quadrado
-      logoRedondo: true,
-      // Slogan da empresa; deixe "" (vazio) se não tiver
-      slogan: "",
-      // Link de avaliação gerado pelo GOOGLE_AVALIA.py
-      linkAvaliacao: "https://search.google.com/local/writereview?placeid=ChIJTwx13YVhzpQR1HPNMGBYxMw"
-    };
-
-    /* =========================================================
-       2. IDENTIDADE (logo com plano B em texto, slogan opcional)
-       ========================================================= */
-
-    /**
-     * Mostra o logo da empresa (redondo ou não, conforme o CONFIG); se a
-     * imagem falhar, mostra o nome em texto.
-     * Por que o plano B: um logo quebrado (ícone de imagem) passa
-     * impressão de página abandonada para o cliente do empresário.
-     * @returns {void}
-     */
-    function carregarIdentidade() {
-      const logo = document.getElementById("logo");
-      const nome = document.getElementById("nome-empresa");
-      const slogan = document.getElementById("slogan");
-
-      document.title = `Avalie ${CONFIG.nome}`;
-      nome.textContent = CONFIG.nome;
-      logo.alt = CONFIG.nome;
-
-      logo.classList.toggle("logo-redondo", CONFIG.logoRedondo);
-      logo.addEventListener("load", () => { logo.hidden = false; });
-      logo.addEventListener("error", () => { nome.hidden = false; });
-      logo.src = CONFIG.logo;
-
-      if (CONFIG.slogan.trim()) {
-        slogan.textContent = CONFIG.slogan.trim();
-        slogan.hidden = false;
-      }
-    }
-
-    /* =========================================================
-       3. BOTÃO
-       ========================================================= */
-
-    /**
-     * Aponta o botão (e as estrelas em arco) para o formulário de avaliação do Google.
-     * Por que links (<a>) e não redirecionamento por script: funcionam com
-     * toque simples, são lidos por leitores de tela e não dependem de nada
-     * além do endereço. As estrelas também levam ao Google porque quem vê
-     * uma nota naturalmente toca nela.
-     * @returns {void}
-     */
-    function configurarBotao() {
-      const botao = document.getElementById("botao-avaliar");
-      const progresso = botao.querySelector(".progresso-botao");
-      let temporizadorReset;
-      botao.href = CONFIG.linkAvaliacao;
-      document.getElementById("link-estrelas").href = CONFIG.linkAvaliacao;
-
-      function resetarBotao() {
-        clearTimeout(temporizadorReset);
-        botao.classList.remove("is-carregando");
-        progresso.getAnimations().forEach((animacao) => animacao.cancel());
-        progresso.style.width = "0px";
-      }
-
-      window.addEventListener("pageshow", resetarBotao);
-
-      botao.addEventListener("click", (evento) => {
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-        evento.preventDefault();
-        if (botao.classList.contains("is-carregando")) return;
-
-        botao.classList.add("is-carregando");
-        const largura = Math.min(300, window.innerWidth - 64);
-        const barra = progresso.animate([
-          { width: "0px" },
-          { width: `${largura}px`, offset: 0.78 },
-          { width: `${largura}px` }
-        ], { duration: 1050, easing: "linear", fill: "forwards" });
-
-        barra.onfinish = () => {
-          window.location.href = CONFIG.linkAvaliacao;
-          temporizadorReset = setTimeout(resetarBotao, 2000);
-        };
-      });
-    }
-
-    /* =========================================================
-       4. INICIALIZAÇÃO
-       ========================================================= */
-    carregarIdentidade();
-    configurarBotao();
-  </script>
-</body>
-</html>
